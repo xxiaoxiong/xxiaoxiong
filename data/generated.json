@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:13:54.343Z",
+  "generatedAt": "2026-12-06T12:11:27.248Z",
   "source": {
     "provider": "GitHub API",
     "query": "author:xxiaoxiong is:pr is:merged; contributionsCollection",
@@ -62,50 +62,11 @@
     }
   ],
   "contributionSummary": {
-    "totalContributions": 1688,
-    "activeDays": 163,
-    "currentStreak": 14,
+    "totalContributions": 1690,
+    "activeDays": 164,
+    "currentStreak": 1,
     "longestStreak": 46,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-11-30",
-            "count": 0,
-            "level": "NONE"
-          },
-          {
-            "date": "2025-12-01",
-            "count": 0,
-            "level": "NONE"
-          },
-          {
-            "date": "2025-12-02",
-            "count": 0,
-            "level": "NONE"
-          },
-          {
-            "date": "2025-12-03",
-            "count": 0,
-            "level": "NONE"
-          },
-          {
-            "date": "2025-12-04",
-            "count": 0,
-            "level": "NONE"
-          },
-          {
-            "date": "2025-12-05",
-            "count": 0,
-            "level": "NONE"
-          },
-          {
-            "date": "2025-12-06",
-            "count": 0,
-            "level": "NONE"
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -2133,6 +2094,15 @@
             "level": "NONE"
           }
         ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-06",
+            "count": 2,
+            "level": "FIRST_QUARTILE"
+          }
+        ]
       }
     ]
   },
@@ -2247,7 +2217,7 @@
     }
   ],
   "previousSuccessfulGeneration": {
-    "generatedAt": "2026-12-05T12:13:54.343Z",
+    "generatedAt": "2026-12-06T12:11:27.248Z",
     "recordCount": 6
   }
 }
